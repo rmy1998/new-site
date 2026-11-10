@@ -1,6 +1,9 @@
 ---
 title: "Rational codegree Turán density of hypergraphs"
-publication_status: preprint
+publication_status: accepted
+review_journal: "Bulletin of the London Mathematical Society"
+review_status: "Accepted"
+hide_arxiv_citation: true
 authors:
 - Jun Gao
 - Oleg Pikhurko
