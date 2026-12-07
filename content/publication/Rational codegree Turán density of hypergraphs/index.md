@@ -1,9 +1,6 @@
 ---
 title: "Rational codegree Turán density of hypergraphs"
-publication_status: accepted
-review_journal: "Bulletin of the London Mathematical Society"
-review_status: "Accepted"
-hide_arxiv_citation: true
+publication_status: published
 authors:
 - Jun Gao
 - Oleg Pikhurko
@@ -11,7 +8,7 @@ authors:
 - Shumin Sun
 date: "2026-01-02T00:00:00Z"
 publication_year: 2026
-doi: ""
+doi: "10.1112/blms.70577"
 
 # Schedule page publish date (NOT publication's date).
 
@@ -21,8 +18,8 @@ doi: ""
 publication_types: ["article"]
 
 # Publication name and optional abbreviated publication name.
-publication: ""
-publication_short: ""
+publication: "Bulletin of the London Mathematical Society (2026)"
+publication_short: "Bull. Lond. Math. Soc. (2026)"
 
 abstract: We show that the set of codegree Turán densities of finite families contains all rational numbers and answer a question of Mubayi and Zhao regarding non-principality.
 
