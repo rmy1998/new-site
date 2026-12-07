@@ -18,8 +18,8 @@ doi: "10.1112/blms.70577"
 publication_types: ["article"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Bulletin of the London Mathematical Society (2026)"
-publication_short: "Bull. Lond. Math. Soc. (2026)"
+publication: "Bulletin of the London Mathematical Society 58(12) (2026), e70577"
+publication_short: "Bull. Lond. Math. Soc. 58(12) (2026), e70577"
 
 abstract: We show that the set of codegree Turán densities of finite families contains all rational numbers and answer a question of Mubayi and Zhao regarding non-principality.
 
